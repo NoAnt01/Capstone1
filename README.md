@@ -14,6 +14,11 @@
 <p>👨🏻‍💻 노성겸</p>
 <p>Firebase를 연동해서 데이터베이스를 관리하고 사용자 인증, 데이터 처리 등 핵심 로직을 구현했습니다.</p>
 
+<h1>실행화면</h1>
+<br>
+[캡스톤_실행영상_압축버전](https://github.com/NoAnt01/Capstone1/issues/1#issue-6198846037)
+<br><br>
+
 <h1>개발일정</h1>
 <img width="1038" height="1276" alt="image" src="https://github.com/user-attachments/assets/7abee661-57d4-44af-ae9b-3a6d299b6f35" />
 
